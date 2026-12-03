@@ -1,4 +1,8 @@
 
+<p align="center">
+  <img src="./banner.jpg" width="100%" alt="Maryam YP Banner" />
+</p>
+
 <h1 align="center">Maryam YP</h1>
 
 <h3 align="center">
